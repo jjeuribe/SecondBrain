@@ -1,0 +1,29 @@
+# Obsidian cache
+.obsidian/cache/
+
+# Obsidian trash
+.trash/
+
+# Obsidian plugins
+.obsidian/plugins/
+
+# Obsidian themes
+.obsidian/themes/
+
+# Obsidian workspace
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Obsidian settings
+.obsidian/app.json
+.obsidian/appearance.json
+.obsidian/backlink.json
+.obsidian/community-plugins.json
+.obsidian/core-plugins.json
+.obsidian/core-plugins-migration.json
+.obsidian/graph.json
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
