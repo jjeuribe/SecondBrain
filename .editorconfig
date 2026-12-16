@@ -7,8 +7,8 @@ root = true
 charset = utf-8
 # Use spaces instead of tabs for indentation
 indent_style = space
-# Use two spaces per indentation level
-indent_size = 2
+# Use four spaces per indentation level
+indent_size = 4
 # Remove spaces and tabs at the end of lines
 trim_trailing_whitespace = true
 # Use Unix-style line endings (LF)
